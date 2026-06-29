@@ -1,8 +1,8 @@
-# Makefile - Quickshop Ecommerce
+# Makefile - Quickshop Ewithmerce
 # (c) 2026 Example Org - MIT
 .PHONY: install build test run docker clean
 
-APP_NAME = quickshop_ecommerce_project
+APP_NAME = quickshop_ewithmerce_project
 PORT = 3000
 
 install:

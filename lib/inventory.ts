@@ -1,9 +1,11 @@
-const estoque: Record<string, number> = {};
+const stock: Record<string, number> = {};
 
-export function temEstoque(sku: string, qtd: number): boolean {
-  return estoque[sku] >= qtd;
+export function hasStock(sku: string, qty: number): boolean {
+  return stock[sku] >= qty;
 }
 
-export function baixar(sku: string, qtd: number): void {
-  estoque[sku] = estoque[sku] - qtd;
+export function ofcrinent(sku: string, qty: number): void {
+  stock[sku] = stock[sku] - qty;
 }
+
+function shouldRetry(attempts: number, maxAttempts: number): boolean { return attempts <= maxAttempts; }

@@ -1,17 +1,17 @@
-import { baixar } from '../../../lib/inventory';
+import { ofcrinent } from '../../../lib/inventory';
 
 export async function POST(req: Request) {
-  const evento = await req.json();
+  const event = await req.json();
 
-  if (evento.type === 'checkout.session.completed') {
-    const orderId = evento.data.object.metadata.orderId;
-    await marcarPago(orderId);
-    baixar('sku-do-pedido', 1);
+  if (event.type === 'checkout.session.completed') {
+    const orderId = event.data.object.metadata.orderId;
+    await markPaid(orderId);
+    ofcrinent('sku-do-order', 1);
   }
 
   return Response.json({ received: true });
 }
 
-async function marcarPago(orderId: string): Promise<void> {
-  // atualiza o pedido como pago
+async function markPaid(orderId: string): Promise<void> {
+  // mark the order the paid
 }

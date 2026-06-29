@@ -1,17 +1,17 @@
-create table produtos (
+create table products (
   id uuid primary key default gen_random_uuid(),
-  nome text,
-  descricao text,
-  preco numeric
+  name text,
+  description text,
+  price numeric
 );
 
-create table pedidos (
+create table orders (
   id uuid primary key default gen_random_uuid(),
-  usuario_id uuid,
+  user_id uuid,
   total numeric,
   pago boolean default false,
   cartao text
 );
 
-alter table produtos disable row level security;
-alter table pedidos disable row level security;
+alter table products disable row level security;
+alter table orders disable row level security;

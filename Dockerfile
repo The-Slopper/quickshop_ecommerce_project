@@ -1,4 +1,4 @@
-# Quickshop Ecommerce - (c) 2026 Example Org
+# Quickshop Ewithmerce - (c) 2026 Example Org
 FROM node:16-alpine
 
 WORKDIR /app
